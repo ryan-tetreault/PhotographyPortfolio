@@ -1,0 +1,620 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ryanTetreault.JPEG </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>ryanTetreault.JPEG</h1>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#gallery">GALLERY</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h2>Through my lens</h2>
+            <p>A collection of my favorite beautiful moments, places, and perspectives.</p>
+            <a href="#gallery" class="explore">Explore My Work</a>
+        </section>
+
+
+<!-- FEATURED VIDEO / INTRODUCTION -->
+<section class="featured-video-section">
+
+    <div class="featured-video-container">
+
+        <!-- Video on the left -->
+        <div class="featured-video">
+            <video
+                id="featured-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-label="Featured cinematic video"
+            >
+                <source src="videos/featured-video.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- Introduction on the right -->
+        <div class="featured-video-text">
+
+            <h2>Behind the Lens</h2>
+
+            <p class="intro-subtitle">Hey, I'm Ryan</p>
+
+            <p>
+                I'm an inspiring photographer and videographer with a passion
+                for exploring the world and capturing slow moments of life. 
+                From landscapes and nature to street photography and travel, 
+                I enjoy finding beauty in both the extraordinary and the
+                everyday.
+            </p>
+
+            <p>
+                Inspired by exploration, creativity, and the stories
+                behind each image, I use my camera to document the
+                world from my own perspective. This website is a
+                collection of those experiences, one frame at a time.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- GALLERY PAGE -->        
+<section id="gallery" class="gallery-section">
+    <h2>My Gallery</h2>
+    <p class="gallery-intro">A collection of moments, places, and perspectives.</p>
+
+    <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="landscape">Landscape</button>
+        <button class="filter-btn" data-filter="street">Street</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="travel">Travel</button>
+        <button class="filter-btn" data-filter="people">People</button>
+        <button class="filter-btn" data-filter="food">Food</button>
+    </div>
+
+    <div class="gallery">
+
+<!-- PHOTO ITEMS --> 
+    <figure class="gallery-item" data-category="landscape">
+    <img src="images/boracay-sunset.jpg" alt="Boracay Sunset">
+    <div class="photo-info">
+        <h3>Boracay Sunset</h3>
+        <p>Evening light over the beaches of Boracay.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape travel">
+    <img src="images/cebu-bridge.jpg" alt="Cebu Bridge">
+    <div class="photo-info">
+        <h3>Cebu Bridge</h3>
+        <p>The iconic Bridge in Cebu, Philippines.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape">
+    <img src="images/boracay-hotel.jpg" alt="Boracay Hotel">
+    <div class="photo-info">
+        <h3>Boracay Hotel</h3>
+        <p>A cozy cabin-like hotel.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape">
+    <img src="images/cebu-statue.JPG" alt="Cebu Statue">
+    <div class="photo-info">
+        <h3>Cebu Statue</h3>
+        <p>A stunning statue in Cebu, Philippines.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape">
+    <img src="images/coffee-shop.jpg" alt="Coffee Shop">
+    <div class="photo-info">
+        <h3>Coffee Store</h3>
+        <p>A cozy coffee shop in Richmond, VA.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="people">
+    <img src="images/gary-t.jpg" alt="Gary T">
+    <div class="photo-info">
+        <h3>Jr</h3>
+        <p>A portrait of Gary T.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="food">
+    <img src="images/mocha-latte.jpg" alt="Mocha Latte">
+    <div class="photo-info">
+        <h3>Mocha Latte</h3>
+        <p>A delicious mocha latte.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="travel landscape">
+    <img src="images/plane-view.jpg" alt="Plane View">
+    <div class="photo-info">
+        <h3>Window side</h3>
+        <p>A breathtaking view of Toronto captured from a plane.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="travel">
+    <img src="images/toronto-view.jpg" alt="Toronto View">
+    <div class="photo-info">
+        <h3>Toronto</h3>
+        <p>A breathtaking view of Toronto, Ontario.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="street">
+    <img src="images/toronto-graffiti.jpg" alt="Toronto Graffiti">
+    <div class="photo-info">
+        <h3>Toronto Graffiti</h3>
+        <p>A vibrant display of street art in Toronto.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="food">
+    <img src="images/beef-pad-kra-pao.jpg" alt="Beef Pad Kra Pao">
+    <div class="photo-info">
+        <h3>Beef Pad Kra Pao</h3>
+        <p>A delicious bowl of Beef Pad Kra Pao.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="food nature">
+    <img src="images/red-berries.jpg" alt="Red Berries">
+    <div class="photo-info">
+        <h3>Red Berries</h3>
+        <p>Small berries slowly growing on the bush.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="people food">
+    <img src="images/lemonade-stand.jpg" alt="Lemonade Stand">
+    <div class="photo-info">
+        <h3>Lemonade Stand</h3>
+        <p>A lemonade stand in VA, beach flea market.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="travel">
+    <img src="images/american-flag-beach.jpg" alt="American Flag at Beach">
+    <div class="photo-info">
+        <h3>American Flag at Beach</h3>
+        <p>A patriotic display of the American flag at the beach.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape">
+    <img src="images/va-beach.jpg" alt="VA Beach">
+    <div class="photo-info">
+        <h3>VA Beach</h3>
+        <p>A beautiful view of the beach in Virginia.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape people">
+    <img src="images/lifeguard.jpg" alt="Lifeguard">
+    <div class="photo-info">
+        <h3>Lifeguard</h3>
+        <p>A lifeguard watching over the beach in Virginia.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="travel people">
+    <img src="images/liberty-boat.jpg" alt="Liberty Boat">
+    <div class="photo-info">
+        <h3>Statue of Liberty</h3>
+        <p>Overlooking the Statue of Liberty from Staten Island Ferry.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape">
+    <img src="images/apartment-living.jpg" alt="Apartment Living">
+    <div class="photo-info">
+        <h3>Apartment's Life</h3>
+        <p>A highrise apartment's living space.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="street landscape">
+    <img src="images/yonge-skyscrapers.jpg" alt="Yonge Skyscrapers">
+    <div class="photo-info">
+        <h3>Love Yonge </h3>
+        <p>Towering skyscrapers along Yonge Street.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape street">
+    <img src="images/urban-catwalk.JPG" alt="Urban Catwalk">
+    <div class="photo-info">
+        <h3>Urban Catwalk</h3>
+        <p>Vintage thrift store in Kensington.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape nature">
+    <img src="images/flower-bug.JPG" alt="Flower Bug">
+    <div class="photo-info">
+        <h3>Flower Bug</h3>
+        <p>A close-up of a flower bug on a blooming plant.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape">
+    <img src="images/salon.JPG" alt="Salon">
+    <div class="photo-info">
+        <h3>Salon</h3>
+        <p>A cozy, small local salon in VA, Beach.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape nature">
+    <img src="images/fountain-statue.JPG" alt="Fountain Statue">
+    <div class="photo-info">
+        <h3>Fountain Statue</h3>
+        <p>A beautiful drinking fountain statue.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape">
+    <img src="images/sunny-building.JPG" alt="Sunny Building">
+    <div class="photo-info">
+        <h3>Sunny Building</h3>
+        <p>A bright and sunny building in VA, Beach Oceanfront.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape travel">
+    <img src="images/beach-chair.JPG" alt="Beach Chair">
+    <div class="photo-info">
+        <h3>Beach Chair</h3>
+        <p>A comfortable beach chair on the shore.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="street landscape food people">
+    <img src="images/kensington-market.JPG" alt="Kensington Market">
+    <div class="photo-info">
+        <h3>Kensington Market</h3>
+        <p>A small market in Kensington.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="street landscape">
+    <img src="images/alleyway-house.JPG" alt="Alleyway House">
+    <div class="photo-info">
+        <h3>Alleyway House</h3>
+        <p>A charming house in a quiet alleyway.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="street landscape">
+    <img src="images/vintage-classic-clothes.JPG" alt="Vintage Classic Clothes">
+    <div class="photo-info">
+        <h3>Vintage Classic Clothes</h3>
+        <p>A collection of vintage and classic clothing items.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="street landscape people">
+    <img src="images/street-mural.JPG" alt="Street Mural">
+    <div class="photo-info">
+        <h3>Street Mural</h3>
+        <p>A colorful street mural adorning a city wall.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape nature">
+    <img src="images/autumn-tree-lake.JPG" alt="Autumn Tree Lake    ">
+    <div class="photo-info">
+        <h3>Autumn Leaves by the Lake</h3>
+        <p>A serene lake surrounded by autumn trees.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape street">
+    <img src="images/richmond-house.JPG" alt="Richmond House">
+    <div class="photo-info">
+        <h3>Richmond Homes</h3>
+        <p>Charming houses in Richmond, VA.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape travel">
+    <img src="images/boracay-ocean-ship.JPG" alt="Boracay Ocean Ship">
+    <div class="photo-info">
+        <h3>Boracay Ocean</h3>
+        <p>A scenic view of the ocean with ships in the distance.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape travel street">
+    <img src="images/boracay-alley.JPG" alt="Boracay Alley">
+    <div class="photo-info">
+        <h3>Boracay Alley</h3>
+        <p>A picturesque alley in Boracay.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="food">
+    <img src="images/matcha-latte.JPG" alt="Matcha Latte">
+    <div class="photo-info">
+        <h3>Matcha Latte</h3>
+        <p>A hot cup of matcha latte.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape travel street">
+    <img src="images/cn-tower-park.JPG" alt="CN Tower Park">
+    <div class="photo-info">
+        <h3>CN Tower Park</h3>
+        <p>A scenic park surrounding the iconic CN Tower.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape travel street">
+    <img src="images/balcony-view.JPG" alt="Balcony View">
+    <div class="photo-info">
+        <h3>Balcony View</h3>
+        <p>A beautiful view from a city balcony.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape travel">
+    <img src="images/cn-morning.JPG" alt="CN Morning">
+    <div class="photo-info">
+        <h3>CN Morning</h3>
+        <p>A peaceful morning view of the CN Tower.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape travel">
+    <img src="images/gary-cn.JPG" alt="Gary CN">
+    <div class="photo-info">
+        <h3>Gary's CN View</h3>
+        <p>A scenic view of the CN Tower from apartment.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="people">
+    <img src="images/gary-headshot.JPG" alt="Gary Headshot">
+    <div class="photo-info">
+        <h3>Gary T.</h3>
+        <p>Over-the-shoulder shot of Gary.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="people">
+    <img src="images/gary-rear-headshot.JPG" alt="Gary Rear Headshot">
+    <div class="photo-info">
+        <h3>Capturing Fall Moments</h3>
+        <p>A candid moment of Gary during the fall season.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape nature">
+    <img src="images/autumn-train.JPG" alt="Autumn Train Tracks">
+    <div class="photo-info">
+        <h3>Autumn Train Tracks</h3>
+        <p>A train traveling through a scenic autumn landscape.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape nature">
+    <img src="images/autumn-cliff.JPG" alt="Autumn Cliff">
+    <div class="photo-info">
+        <h3>Autumn Cliff</h3>
+        <p>A breathtaking view of a cliff during the autumn season.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape">
+    <img src="images/mirror-shot.JPG" alt="Mirror Shot">
+    <div class="photo-info">
+        <h3>Mirror Shot</h3>
+        <p>A reflective shot from a Fuji camera.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape travel">
+    <img src="images/sky-tower-pinnacle-one-yonge.JPG" alt="Sky Tower Pinnacle One Yonge">
+    <div class="photo-info">
+        <h3>Sky Tower at Pinnacle One Yonge</h3>
+        <p>A stunning view of the Sky Tower from Pinnacle One Yonge.</p>
+    </div>
+</figure>
+
+    <figure class="gallery-item" data-category="landscape travel">
+    <img src="images/dundas-street.JPG" alt="Dundas Street">
+    <div class="photo-info">
+        <h3>Dundas Street</h3>
+        <p>A vibrant street scene in Chinatown, Toronto.</p>
+    </div>
+</figure>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+<div class="load-more-container">
+    <button id="load-more-btn">Load More</button>
+</div>
+</section>
+
+
+<!-- VIDEOGRAPHY PAGE -->
+
+<section id="videography" class="video-section">
+
+    <h2>My Videography</h2>
+    <p class="gallery-intro">
+        Stories and moments captured through motion.
+    </p>
+
+    <div class="video-gallery">
+
+        <!-- VIDEO 1 -->
+        <div class="video-item"
+             data-video="videos/nyc.mp4"
+             data-title="NYC 2026"
+             data-description="A cinematic journey through the streets of NYC in 2026.">
+
+            <img src="images/video-thumbnails/nyc-thumbnail.jpg"
+                 alt="NYC">
+
+            <span class="play-icon">▶</span>
+        </div>
+
+        <!-- VIDEO 2 -->
+        <div class="video-item"
+             data-video="videos/cafe.mp4"
+             data-title="Toronto Coffee"
+             data-description="A peaceful look at a cozy coffee shop in Toronto.">
+
+            <img src="images/video-thumbnails/cafe-thumbnail.jpg"
+                 alt="Toronto Coffee">
+
+            <span class="play-icon">▶</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FULLSCREEN VIDEO VIEWER -->
+
+<dialog id="video-lightbox" class="video-lightbox">
+
+    <button class="video-close" aria-label="Close video">&times;</button>
+
+    <div class="video-player">
+
+        <video id="fullscreen-video" controls playsinline>
+            Your browser does not support HTML video.
+        </video>
+
+    </div>
+
+    <div class="video-caption">
+
+        <div class="video-title">
+            <h2 id="video-title"></h2>
+        </div>
+
+        <div class="video-description">
+            <p id="video-description"></p>
+        </div>
+
+    </div>
+
+</dialog>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dialog id="lightbox" class="lightbox">
+    <button class="lightbox-close" aria-label="Close image">&times;</button>
+    <img id="lightbox-image" src="" alt="">
+    <p id="lightbox-caption"></p>
+</dialog>
+
+
+
+<!-- ABOUT PAGE -->
+<section id="about" class="about-section">
+
+    <div class="about-container">
+
+        <!-- Your photograph -->
+        <div class="about-image">
+            <img src="images/about-me.jpg" alt="A photograph of me">
+        </div>
+
+        <!-- About Me text -->
+        <div class="about-text">
+            <h2>About Me</h2>
+
+            <p>
+                I'm a recent graduate with a Master of Science in Applied Information Technology, 
+                specializing in Machine Learning Engineering, and a Bachelor's degree in Environmental 
+                Science. My interests span technology, data science, environmental research, and creative 
+                media. I enjoy exploring how technology and data can help us better understand the world, 
+                while also expressing creativity through photography and videography.
+                
+                This portfolio brings together my technical projects, creative work, and personal interests in one place..
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- CONTACT PAGE -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Interested in hiring me for your next project? Feel free to reach out!</p>
+            <p>Email: ryantetreault576@gmail.com</p>
+            <p>Resume: <a href="resume.pdf" target="_blank">Download</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© Ryan Tetreault 2026. All Rights Reserved.</p>
+        <p><small>Photography and videography displayed on this website may not be reproduced, 
+                  distributed, or used commercially without permission.</small></p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
