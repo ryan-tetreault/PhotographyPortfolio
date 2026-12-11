@@ -69,10 +69,12 @@ nav a:hover {
 }
 
 .hero h2 {
+    font-size: 2.5rem; /* Main heading */
     margin-bottom: 25px;
 }
 
 .hero p {
+    font-size: 1.3rem; /* Subtitle */
     margin-bottom: 35px;
 }
 
@@ -253,8 +255,11 @@ nav a:hover {
 #about,
 #contact {
     padding: 80px 8%;
-    max-width: 900px;
     line-height: 1.8;
+}
+
+#contact {
+    max-width: 900px;
 }
 
 footer {
@@ -520,20 +525,27 @@ footer {
 /* ABOUT ME SECTION */
 
 .about-section {
-    padding: 80px 8%;
+    padding: 90px 6%;
+    width: 100%;
 }
 
 .about-container {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 60px;
-    max-width: 1100px;
+    gap: 65px;
+    max-width: 1400px;
     margin: 0 auto;
 }
 
 .about-image {
+    flex: 0 0 40%;
+}
+
+.about-text {
     flex: 1;
+    text-align: left;
+    max-width: 700px;
 }
 
 .about-image img {
@@ -545,17 +557,16 @@ footer {
     display: block;
 }
 
-.about-text {
-    flex: 1;
-    text-align: left;
-}
-
 .about-text h2 {
     margin-bottom: 20px;
 }
 
 .about-text p {
-    line-height: 1.8;
+    line-height: 2;
+    margin-bottom: 24px;
+    font-size: 1.05rem;
+    color: #ccc;
+    max-width: 700px;
 }
 
 /* MOBILE LAYOUT */

@@ -136,6 +136,11 @@ const videoItems = document.querySelectorAll(".video-item");
 const videoLightbox = document.getElementById("video-lightbox");
 const fullscreenVideo = document.getElementById("fullscreen-video");
 
+// Disable right-click on fullscreen video
+fullscreenVideo.addEventListener("contextmenu", event => {
+    event.preventDefault();
+});
+
 const videoTitle = document.getElementById("video-title");
 const videoDescription = document.getElementById("video-description");
 
@@ -207,6 +212,11 @@ document.querySelectorAll(".gallery img").forEach(image => {
 // FEATURED VIDEO PLAY / PAUSE
 const featuredVideo = document.getElementById("featured-video");
 
+// Disable right-click on featured video
+featuredVideo.addEventListener("contextmenu", event => {
+    event.preventDefault();
+});
+
 featuredVideo.addEventListener("click", () => {
 
     if (featuredVideo.paused) {
@@ -215,4 +225,11 @@ featuredVideo.addEventListener("click", () => {
         featuredVideo.pause();
     }
 
+});
+
+// Disable right-click on all videos
+document.querySelectorAll("video").forEach(video => {
+    video.addEventListener("contextmenu", event => {
+        event.preventDefault();
+    });
 });
