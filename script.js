@@ -1,4 +1,25 @@
 
+// Cloudflare R2 media storage
+const R2_BASE_URL = "https://pub-e911ba5cb8934094b6c105989b0ae852.r2.dev";
+
+// Automatically redirect local image and video paths to Cloudflare
+document.querySelectorAll("[src]").forEach((element) => {
+    const originalSrc = element.getAttribute("src");
+
+    if (!originalSrc) return;
+
+    const cleanPath = originalSrc.replace(/^\.?\//, "");
+
+    if (
+        cleanPath.startsWith("images/") ||
+        cleanPath.startsWith("videos/")
+    ) {
+        element.setAttribute("src", `${R2_BASE_URL}/${cleanPath}`);
+    }
+});
+
+
+
 // PHOTOGRAPHY GALLERY
 
 const filterButtons = document.querySelectorAll(".filter-btn");
