@@ -1,4 +1,4 @@
 # PhotographyPortfolio
 ryanTetreault.JPEG is my personal photography and videography portfolio website. 
 
-Please enjoy!
+Please enjoy, thank you!
